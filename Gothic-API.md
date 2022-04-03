@@ -25,12 +25,12 @@ All files have a specific structure:
 
 The API can be separated into several large groups of classes.
 
-0. zCObject - is the main class. All game objects are inherited from it.
-1. [Models and visuals](https://github.com/Gratt-5r2/UnionProject/wiki/Models-and-visuals)
-2. [Static and interactive objects](https://github.com/Gratt-5r2/UnionProject/wiki/Static-and-interactive-objects)
-3. Animations
-4. [Interface](https://github.com/Gratt-5r2/UnionProject/wiki/Interface)
-5. Scripts
-6. Worlds
-7. Renderer
-8. Other
+1. [Base objects](https://github.com/Gratt-5r2/UnionProject/wiki/Base-objects)
+2. [Models and visuals](https://github.com/Gratt-5r2/UnionProject/wiki/Models-and-visuals)
+3. [Static and interactive objects](https://github.com/Gratt-5r2/UnionProject/wiki/Static-and-interactive-objects)
+4. Animations
+5. [Interface](https://github.com/Gratt-5r2/UnionProject/wiki/Interface)
+6. Scripts
+7. Worlds
+8. Renderer
+9. Other
