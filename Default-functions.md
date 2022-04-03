@@ -1,4 +1,4 @@
-Standard functions is contains in the `plugin.cpp`. It are such functions that calls by the Union automatically. Each function is associated with a specific event in the engine. That mean if associated function called in the engine - it called in this project too.
+Default functions is contains in the `plugin.cpp`. It are such functions that calls by the Union automatically. Each function is associated with a specific event in the engine. That mean if associated function called in the engine - it called in this project too.
 
 # Functions list
 Project includes the most popular and needed functions. These functions are enough to realize the logic of small plugins without modifying the engine.
@@ -29,4 +29,4 @@ Project includes the most popular and needed functions. These functions are enou
 ```
 
 # Declaration
-To create a standart function used the `dllexport` directive. Union will automatically find the functions and create an association for them. The association is created using a hook. One hook can call associated functions for some plugins. If the function is empty, the association is not created. This optimization automatically reduces the number of hook types.
+To create a default function used the `dllexport` directive. Union will automatically find the functions and create an association for them. The association is created using a hook. One hook can call associated functions for some plugins. If the function is empty, the association is not created. This optimization automatically reduces the number of hook types.
