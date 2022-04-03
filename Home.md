@@ -2,10 +2,10 @@
 # Home
 
 - [Introduction](https://github.com/Gratt-5r2/UnionProject/wiki/Introduction)
-- [Project hierarchy](https://github.com/Gratt-5r2/UnionProject/wiki/Project-hierarchy)
-- [Default functions](https://github.com/Gratt-5r2/UnionProject/wiki/Default-functions)
+  - [Project hierarchy](https://github.com/Gratt-5r2/UnionProject/wiki/Project-hierarchy)
+  - [Default functions](https://github.com/Gratt-5r2/UnionProject/wiki/Default-functions)
 - [Gothic API](https://github.com/Gratt-5r2/UnionProject/wiki/Gothic-API)
-- User API
+  - User API
 - Hooks
 - Rtti patch
 - Union API
