@@ -8,7 +8,13 @@ cexport void* RTDynamicCast_MT = (void*)__RTDynamicCast;
 
 * `MD` uses a dynamic runtime library and dynamic_cast imported from msvcr dll. You should call the `Union::DefineCRTVersion` function from `DllMain`:
 ```cpp
-Union.DefineCRTVersion( _VC_CRT_MAJOR_VERSION, _VC_CRT_MINOR_VERSION, _VC_CRT_BUILD_VERSION, _VC_CRT_RBUILD_VERSION );
+#include <crtversion.h>
+
+Union.DefineCRTVersion(
+  _VC_CRT_MAJOR_VERSION,
+  _VC_CRT_MINOR_VERSION,
+  _VC_CRT_BUILD_VERSION,
+  _VC_CRT_RBUILD_VERSION );
 ```
 
 ⠀
