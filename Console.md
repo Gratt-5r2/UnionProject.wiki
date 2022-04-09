@@ -1,4 +1,6 @@
 # class `CConsole`
+Allow to print messager to the default output device.
+
 `static void Show()` - show console window\
 `static void Hide()` - hide console window\
 `static void Release()` - release console window\
@@ -8,7 +10,7 @@
 `CCmd& Print( const CStringW& str )` - print UNICODE text\
 `CCmd& Print( const text str, const CPID& cp = ANSI_CODEPAGE_CYRILLIC )` - print `char*` text\
 `CCmd& Print( const wtext str )` - print `wchar_t*` text\
-`CCmd& operator << ( any ptr )` - print object\
+`CCmd& operator << ( any ptr )` - print object
 
 ⠀
 # enum `ECmdColorID`
