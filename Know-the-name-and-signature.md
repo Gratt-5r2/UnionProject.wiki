@@ -1,0 +1,2 @@
+The full information of the most engine functions can be found in the Gothic API - in classes or in the Names files.
+Names files `G1_Names.h, G1A_Names.h, G2_Names.h, G2A_Names.h` contains demangled names of variables, constants, functions and methods used in the engine. All names has address, type, calling convention, containing class name, arguments, static or virtual modifiers.
