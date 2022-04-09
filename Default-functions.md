@@ -1,3 +1,5 @@
+[← Home](https://github.com/Gratt-5r2/UnionProject/wiki)
+
 Default functions is contains in the `plugin.cpp`. It are such functions that calls by the Union automatically. Each function is associated with a specific event in the engine. That mean if associated function called in the engine - it called in this project too.
 
 # Functions list
