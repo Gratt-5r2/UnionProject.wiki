@@ -52,3 +52,6 @@ unsigned int FindEngineAddress( string function_name, string type_anchor )
 ⠀
 # NOTES:
 **[1]** if you made a mistake in the hook using `CreateHookByName`, the system will show the problem on game start.
+
+⠀  
+[← Previous page](https://github.com/Gratt-5r2/UnionProject/wiki/Create-a-new-function) | [Next page →](https://github.com/Gratt-5r2/UnionProject/wiki/Hook-example-%231)
