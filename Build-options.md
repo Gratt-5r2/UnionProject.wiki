@@ -13,3 +13,6 @@ To compile the plugin you should check the options.
 4. Press F7 (or Ctrl+Shift+B) and wait for compilation to finish.
 5. Move your dll to the `Gothic\System\Autorun\` directory.
 6. Start the Game. You should see the Message in the menu.
+
+⠀  
+[← Previous page](https://github.com/Gratt-5r2/UnionProject/wiki/Default-functions) | [Home →](https://github.com/Gratt-5r2/UnionProject/wiki)
