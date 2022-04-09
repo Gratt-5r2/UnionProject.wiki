@@ -156,7 +156,7 @@ long vdf_set_unzip_multithreading(long allow)
 ```cpp
 long vdf_updatephysicaltable()
 ```
-**Check all physical files and add new.**\
+**Check all physical files and add new.**
 
 ⠀
 ```cpp
