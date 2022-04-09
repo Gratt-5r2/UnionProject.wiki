@@ -15,7 +15,7 @@ Collections:
 Strings:
 - String
 - Unicode string
-- UTF-8 converter
+- [UTF-8 converter](https://github.com/Gratt-5r2/UnionProject/wiki/UTF8StringConverter)
 - RowString
 
 Output:
