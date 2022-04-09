@@ -3,8 +3,8 @@
 Union API contains some classes that are used by Union itself.
 
 Hooks:
-- Hook
-- Hook Functions
+- [Hook](https://github.com/Gratt-5r2/UnionProject/wiki/Hook)
+- [Hook Functions](https://github.com/Gratt-5r2/UnionProject/wiki/Hook-Functions)
 
 Collections:
 - Array
