@@ -1,3 +1,5 @@
+[← Hooks](https://github.com/Gratt-5r2/UnionProject/wiki/Hooks)
+
 A new reverse-compatible function is a function which return value, calling convention **⁽¹⁾** and arguments are equivalent to original function.
 Below are all possible function creation situations:
 
