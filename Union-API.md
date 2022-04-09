@@ -1,0 +1,43 @@
+[← Home](https://github.com/Gratt-5r2/UnionProject/wiki)
+
+Union API contains some classes that are used by Union itself.
+
+Hooks:
+- Hook
+- Hook Functions
+
+Collections:
+- Array
+- ArraySorted
+- Map
+- MapArray
+
+Strings:
+- String
+- Unicode string
+- UTF-8 converter
+- RowString
+
+Output:
+- Console
+- Message
+
+Threading:
+- Thread
+- Event
+- Semaphore
+- ThreadLocker
+
+System:
+- Crc32
+- Crc64
+- Options
+- Timer
+- Union
+
+VDFS:
+- VDFS functions
+- VirtualFile
+
+⠀  
+[← Previous page](https://github.com/Gratt-5r2/UnionProject/wiki/User-API) | [Next page →](https://github.com/Gratt-5r2/UnionProject/wiki)
