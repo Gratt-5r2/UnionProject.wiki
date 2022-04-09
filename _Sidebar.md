@@ -44,4 +44,4 @@
   - [CreateHook and CreateHookByName functions](https://github.com/Gratt-5r2/UnionProject/wiki/CreateHook-and-CreateHookByName-functions)
   - [Hello, world!](https://github.com/Gratt-5r2/UnionProject/wiki/Hook-example-%231)
   - [Change the NPC name](https://github.com/Gratt-5r2/UnionProject/wiki/Hook-example-%232)
-- Rtti patch
+- [dynamic_cast patch](https://github.com/Gratt-5r2/UnionProject/wiki/dynamic_cast-patch)
