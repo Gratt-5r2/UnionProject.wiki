@@ -67,3 +67,6 @@ void oCarsten_StartUp_Hooked() {
 Compile and place `.dll` to the `Gothic\System\Autorun\` directory. Run the game and wait the start screen.
 
 ![image](https://user-images.githubusercontent.com/55413597/162564396-a33f766d-1f16-422c-a778-affb5da3a6af.png)
+
+⠀  
+[← Previous page](https://github.com/Gratt-5r2/UnionProject/wiki/CreateHook-and-CreateHookByName-functions) | [Next page →](https://github.com/Gratt-5r2/UnionProject/wiki/Hook-example-%232)
