@@ -8,7 +8,7 @@
 
 ### Structure
 - [Gothic API](https://github.com/Gratt-5r2/UnionProject/wiki/Gothic-API)
-- User API
+- [User API](https://github.com/Gratt-5r2/UnionProject/wiki/User-API)
 - Union API
 
 - [Hooks](https://github.com/Gratt-5r2/UnionProject/wiki/Hooks)
