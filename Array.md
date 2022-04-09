@@ -1,4 +1,6 @@
-# class Array
+[← Union API](https://github.com/Gratt-5r2/UnionProject/wiki/Union-API)
+
+# class Array<T>
 **Constructors:**\
 `Array()` - creates a new empty array.\
 `Array( T* copy, const uint& count = Invalid )` - creates a new array and and copies data from memory\
