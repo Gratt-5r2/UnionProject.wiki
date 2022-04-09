@@ -32,3 +32,6 @@ Project includes the most popular and needed functions. These functions are enou
 
 # Declaration
 To create a default function used the `dllexport` directive. Union will automatically find the functions and create an association for them. The association is created using a hook. One hook can call associated functions for some plugins. If the function is empty, the association is not created. This optimization automatically reduces the number of hook types.
+
+⠀  
+[← Previous page](https://github.com/Gratt-5r2/UnionProject/wiki/Project-hierarchy) | [Next page →](https://github.com/Gratt-5r2/UnionProject/wiki/Build-options)
