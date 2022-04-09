@@ -13,7 +13,7 @@
 `HPROC GetFunction()` - returns pointer to thread function.\
 `ulong GetID()` - returns system ID of this thread.\
 `HANDLE GetHandle()` - returns system handle of this thread.\
-`static int WaitForEnd( const Array<Thread> threads, const int& milliseconds = INFINITE )` - wait for all threads end (or time).\
+`static int WaitForEnd( const Array<Thread> threads, const int& milliseconds = INFINITE )` - wait for all threads end (or time).
 
 # Thread priorities
 `THREAD_TO_BACKGROUND`\
