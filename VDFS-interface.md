@@ -23,6 +23,16 @@ long vdf_fclose( long handle )
 
 ⠀
 ```cpp
+long vdf_fread( long handle, char* buffer, long size )
+```
+**Read the file data.**\
+`handle` - handle of the file.\
+`buffer` - where to copy data.\
+`size` - length to read.\
+`return` - count of readed bytes.
+
+⠀
+```cpp
 long vdf_fseek( long handle, long pos )
 ```
 **Change the read file position in the file.**\
