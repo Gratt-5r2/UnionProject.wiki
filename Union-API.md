@@ -36,7 +36,7 @@ System:
 - Union
 
 VDFS:
-- VDFS functions
+- [VDFS functions](https://github.com/Gratt-5r2/UnionProject/wiki/VDFS-interface)
 - VirtualFile
 
 ⠀  
