@@ -21,7 +21,7 @@ Strings:
 Output:
 - [Console](https://github.com/Gratt-5r2/UnionProject/wiki/Console)
 - [Logger](https://github.com/Gratt-5r2/UnionProject/wiki/Logger)
-- Message
+- [Message](https://github.com/Gratt-5r2/UnionProject/wiki/Messages)
 
 Threading:
 - Thread
