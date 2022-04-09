@@ -25,7 +25,7 @@ Output:
 
 Threading:
 - [Thread](https://github.com/Gratt-5r2/UnionProject/wiki/Thread)
-- Event
+- [Event](https://github.com/Gratt-5r2/UnionProject/wiki/Event)
 - Semaphore
 - ThreadLocker
 
