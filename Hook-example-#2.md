@@ -57,3 +57,6 @@ void __fastcall oCNpc_InitByScript( oCNpc* _this, void* p0, int instance, int sa
 Compile, place `.dll` in the game, start the game.
 
 ![image](https://user-images.githubusercontent.com/55413597/162565352-7f74a410-6043-4bb4-8a32-653a08b4ae57.png)
+
+⠀  
+[← Previous page](https://github.com/Gratt-5r2/UnionProject/wiki/Hook-example-%231) | [Next page →](https://github.com/Gratt-5r2/UnionProject/wiki/Hooks)
