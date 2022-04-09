@@ -1,3 +1,5 @@
+[← Hooks](https://github.com/Gratt-5r2/UnionProject/wiki/Hooks)
+
 These functions allow to redirect a call from function `A` to function `B`. And also return the call to function `A` if necessary.
 
 # function `CreateHook`
