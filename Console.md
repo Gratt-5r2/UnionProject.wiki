@@ -1,5 +1,5 @@
 # class `CConsole`
-Allow to print messager to the default output device.
+Allow to print messages to the default output device.
 
 `static void Show()` - show console window\
 `static void Hide()` - hide console window\
