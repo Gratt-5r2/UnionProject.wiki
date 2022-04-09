@@ -46,5 +46,6 @@ cpp:    int __fastcall oCItem_Render_Union(oCItem* _this,struct zTRenderContext 
 **[1]** you can not specify calling convention 1. for function with `__cdecl` 2. for method with `__thiscall`, because this is a default calling convention for this procedure types.  
 **[2]** Never create a virtual method, because this can broke a virtual table of class!  
 **[3]** Never use overloads of the virtual methods (even if your function is not virtual). Use an unique name, because it can broke a virtual table too!
-
+  
+⠀  
 [← Previous page](https://github.com/Gratt-5r2/UnionProject/wiki/Know-the-name-and-signature) | [Next page →](https://github.com/Gratt-5r2/UnionProject/wiki/CreateHook-and-CreateHookByName-functions)
