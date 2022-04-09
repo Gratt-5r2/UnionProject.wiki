@@ -1,6 +1,7 @@
 A new reverse-compatible function is a function which return value, calling convention **⁽¹⁾** and arguments are equivalent to original function.
 Below are all possible function creation situations:
 
+⠀
 # Situations #1 Identical signatures
 These functions are identical to the original ones. In such functions, only the name can change.
 
@@ -25,6 +26,7 @@ name:   0x006734F0 public: virtual int __fastcall oCItem::Render(struct zTRender
 cpp:    int __fastcall oCItem::Render_Union(struct zTRenderContext &) { }
 ```
 
+⠀
 # Situations #2 Compatible signatures
 You can skip some rules for convenience. For example, you can create a simple function the signature of which can technically be compatible with the method.
 
@@ -39,6 +41,7 @@ name:   0x006734F0 public: virtual int __fastcall oCItem::Render(struct zTRender
 cpp:    int __fastcall oCItem_Render_Union(oCItem* _this,struct zTRenderContext &) { }
 ```
 
+⠀
 # NOTES:
 - [1] you can not specify calling convention 1. for function with `__cdecl` 2. for method with `__thiscall`, because this is a default calling convention for this procedure types.
 - [2] Never create a virtual method, because this can broke a virtual table of class!
