@@ -11,6 +11,6 @@
 - [User API](https://github.com/Gratt-5r2/UnionProject/wiki/User-API)
 - [Union API](https://github.com/Gratt-5r2/UnionProject/wiki/Union-API)
 - [Hooks](https://github.com/Gratt-5r2/UnionProject/wiki/Hooks)
-- Rtti patch
+- [dynamic_cast patch](https://github.com/Gratt-5r2/UnionProject/wiki/dynamic_cast-patch)
 
 `// TODO`
