@@ -6,7 +6,7 @@ extern void* __cdecl __RTDynamicCast( void*, long, void*, void*, int );
 cexport void* RTDynamicCast_MT = (void*)__RTDynamicCast;
 ```
 
-* `MD` uses a dynamic runtime library and dynamic_cast imported from msvcr dll. You should call the `Union::DefineCRTVersion` function from `DllMain`:
+* `MD` uses a dynamic runtime library and `dynamic_cast` imported from msvcr dll. You should call the `Union::DefineCRTVersion` function from `DllMain`:
 ```cpp
 #include <crtversion.h>
 
@@ -21,7 +21,7 @@ Union.DefineCRTVersion(
 # Example
 ```cpp
 cexport void Game_Loop() {
-  oCNpc* focusNpc = player->GetFocusVob();
+  oCNpc* focusNpc = dynamic_cast<oCNpc*>( player->GetFocusVob() );
   if( focusNpc )
     screen->PrintCXY( focusNpc->name[0] );
 }
