@@ -7,8 +7,8 @@ Hooks:
 - [Hook Functions](https://github.com/Gratt-5r2/UnionProject/wiki/Hook-Functions)
 
 Collections:
-- Array
-- ArraySorted
+- [Array](https://github.com/Gratt-5r2/UnionProject/wiki/Array)
+- [ArraySorted](https://github.com/Gratt-5r2/UnionProject/wiki/ArraySorted)
 - Map
 - MapArray
 
