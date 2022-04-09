@@ -1,4 +1,4 @@
-# class CLogger
+# class `CLogger`
 Allow to print messages to the file in the disk.
 
 `CLogger( string file )` - creates new logger object and file in the disk.
