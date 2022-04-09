@@ -19,7 +19,8 @@ Strings:
 - RowString
 
 Output:
-- Console
+- [Console](https://github.com/Gratt-5r2/UnionProject/wiki/Console)
+- [Logger](https://github.com/Gratt-5r2/UnionProject/wiki/Logger)
 - Message
 
 Threading:
