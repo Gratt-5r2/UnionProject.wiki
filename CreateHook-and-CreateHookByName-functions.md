@@ -43,7 +43,7 @@ unsigned int FindEngineAddress( string function_name, string type_anchor )
 `type_anchor` - among which signatures to search (`void(__thiscall*)(const zVEC3&)`).
 
 **Return:**  
-`unsigned int` - found address. Or `0xFFFFFFFF` if not found.
+`unsigned int` - found address. Or `0` if not found.
 
 ⠀
 # enum `HookType`  
