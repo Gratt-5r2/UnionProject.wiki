@@ -11,6 +11,41 @@
 `CCmd& operator << ( any ptr )` - print object\
 
 ⠀
+# enum `ECmdColorID`
+`CMD_BLACK` - black text color.\
+`CMD_BLUE` - dark blue text color.\
+`CMD_GREEN` - dark green text color.\
+`CMD_CYAN` - dark cyan text color.\
+`CMD_RED` - dark red text color.\
+`CMD_PURPLE` - dark purple text color.\
+`CMD_YELLOW` - dark yellow text color.\
+`CMD_WHITE` - gray text color.\
+`CMD_INTENSITY` or `CMD_INT` - flag to set color as bright.\
+`CMD_BLACK_INT` - dark gray text color.\
+`CMD_BLUE_INT` - bright blue text color.\
+`CMD_GREEN_INT` - bright green text color.\
+`CMD_CYAN_INT` - bright cyan text color.\
+`CMD_RED_INT` - bright red text color.\
+`CMD_PURPLE_INT` - bright purple text color.\
+`CMD_YELLOW_INT` - bright yellow text color.\
+`CMD_WHITE_INT` - white text color.\
+`CMD_RESET` - reset color to default
+
+**Example:**
+```cpp
+cmd << CMD_GREEN_INT << "success" << CMD_RESET << endl;
+```
+
+⠀
+# struct `Col16`
+`Col16(front = CMD_WHITE, back = CMD_BLACK)` - color descriptor where `front` is a text color and back is a `background` color.
+
+**Example:**
+```cpp
+cmd << Col16( CMD_WHITE_INT, CMD_RED ) << "critical error!" << Col16() << endl;
+```
+
+⠀
 # variable `cmd`
 Is the default Union console object.
 
