@@ -9,7 +9,7 @@
 ### Structure
 - [Gothic API](https://github.com/Gratt-5r2/UnionProject/wiki/Gothic-API)
 - [User API](https://github.com/Gratt-5r2/UnionProject/wiki/User-API)
-- Union API
+- [Union API](https://github.com/Gratt-5r2/UnionProject/wiki/Union-API)
 
 - [Hooks](https://github.com/Gratt-5r2/UnionProject/wiki/Hooks)
 - Rtti patch
