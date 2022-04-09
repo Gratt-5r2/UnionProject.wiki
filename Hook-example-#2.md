@@ -1,3 +1,5 @@
+[← Hooks](https://github.com/Gratt-5r2/UnionProject/wiki/Hooks)
+
 [← Previous example 'Hello, world!'](https://github.com/Gratt-5r2/UnionProject/wiki/Hook-example-%231)
 
 # Add an instance number to the NPC name
