@@ -5,7 +5,7 @@ These functions allow to redirect a call from function `A` to function `B`. And 
 # function `CreateHook`
 
 ```cpp
-class Hook<T> CreateHook( unsigned int or void* func_A, typename T func_B, [enum HookType hook_type = Hook_Auto] )
+class Hook<T> CreateHook( unsigned int or void* func_A, typename T func_B, enum HookType hook_type )
 ```
 
 **Arguments:**  
@@ -20,7 +20,7 @@ class Hook<T> CreateHook( unsigned int or void* func_A, typename T func_B, [enum
 # macro `CreateHookByName`
 This macro uses a `FindEngineAddress` to automatically find the address in the engine.
 ```cpp
-class Hook<T> CreateHookByName( typename T func_A, typename T func_B, [enum HookType hook_type = Hook_Auto] )
+class Hook<T> CreateHookByName( typename T func_A, typename T func_B, enum HookType hook_type )
 ```
 
 **Arguments:**  
