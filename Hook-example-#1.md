@@ -1,3 +1,5 @@
+[← Hooks](https://github.com/Gratt-5r2/UnionProject/wiki/Hooks)
+
 # Show `Hello, world!` box in the game startup.
 The engine has a few functions when called in the game startup. But the first and easy function is a `oCarsten_StartUp`. This functions prepares some console and game settings. So, we know the name of the function, which means we can use the `CreateHookByName` macro.
 
