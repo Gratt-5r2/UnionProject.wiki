@@ -18,30 +18,30 @@
 `void FastRemoveAt( const uint& index )` - removes the element from this array by `index` (unordered)\
 `void RemoveAtBounds( const uint& index, const uint& count )` - removes `count` elements from `index`\
 `void Clear()` - clears this array\
-`void Delete( const T& obj )` - deletes element (with destructors) and removes element from this array\
-`void DeleteAt( const uint& index )` - deletes element (with destructors) and removes element from this array by `index`\
-`void FastDelete( const T& obj )` - deletes element (with destructors) and removes element from this array (unordered)\
-`void FastDeleteAt( const uint& index )` - deletes element (with destructors) and removes element from this array by `index` (unordered)\
-`void DeleteAtBounds( const uint& index, const uint& count )` - deletes (with destructors) `count` elements from `index`\
-`void DeleteData()` - deletes all array elements (with destructors) and clears this array\
-`void MergeArray( const Array& other )` - adds all elements from `other` array to this\
-`void MergeArrayAt( const Array& other, const uint& index )` - adds all elements from `other` array to this at `index`\
-`Array& operator += ( const T& obj )` - adds a new element in the end of this array\
-`Array& operator += ( const Array& other )` - adds all elements from `other` array to this\
-`Array& operator |= ( const T& obj )` - adds a new element in the end if this array doesn't have this element\
-`Array& operator |= ( const Array& other )` - adds all elements from `other` array if this array doesn't have this element\
-`Array& operator -= ( const T& obj )` - removes (first same) elements from this array\
-`Array& operator -= ( const Array& other )` - removes (first same) elements from this array\
-`Array& operator ^= ( const T& obj )` - removes (all same) elements from this array\
-`Array& operator ^= ( const Array& other )` - removes (all same) elements from this array\
-`Array& operator = ( const Array& other )` - clears this and copies all elements from other array\
-`bool operator == ( const Array& other ) const` - compares all elements with `other` array (ordered)\
-`bool operator & ( const T& obj ) const` - checks exists same element in this array\
-`bool CompareLinear( const Array& other ) const` - compares all elements with `other` array (ordered)\
-`bool CompareInsorted( const Array& other ) const` - compares all elements with `other` array (unordered)\
-`Array& Normalize()` - removes identical files\
-`const T& operator[]( const uint& index ) const` - returns element by `index`\
-`T& operator[]( const uint& index )` - returns element by `index`\
+`void Delete( const T& obj )` - deletes element (with destructors) and removes element.\
+`void DeleteAt( const uint& index )` - deletes element (with destructors) and removes element by `index`.\
+`void FastDelete( const T& obj )` - deletes element (with destructors) and removes element (unordered)\
+`void FastDeleteAt( const uint& index )` - deletes element (with destructors) and removes element by `index` (unordered).\
+`void DeleteAtBounds( const uint& index, const uint& count )` - deletes (with destructors) `count` elements from `index`.\
+`void DeleteData()` - deletes all array elements (with destructors) and clears this array.\
+`void MergeArray( const Array& other )` - adds all elements from `other` array to this.\
+`void MergeArrayAt( const Array& other, const uint& index )` - adds all elements from `other` array to this at `index`.\
+`Array& operator += ( const T& obj )` - adds a new element in the end of this array.\
+`Array& operator += ( const Array& other )` - adds all elements from `other` array to this.\
+`Array& operator |= ( const T& obj )` - adds a new element in the end if this array doesn't have this element.\
+`Array& operator |= ( const Array& other )` - adds all elements from `other` array if this array doesn't have this element.\
+`Array& operator -= ( const T& obj )` - removes (first same) elements from this array.\
+`Array& operator -= ( const Array& other )` - removes (first same) elements from this array.\
+`Array& operator ^= ( const T& obj )` - removes (all same) elements from this array.\
+`Array& operator ^= ( const Array& other )` - removes (all same) elements from this array.\
+`Array& operator = ( const Array& other )` - clears this and copies all elements from other array.\
+`bool operator == ( const Array& other ) const` - compares all elements with `other` array (ordered).\
+`bool operator & ( const T& obj ) const` - checks exists same element in this array.\
+`bool CompareLinear( const Array& other ) const` - compares all elements with `other` array (ordered).\
+`bool CompareInsorted( const Array& other ) const` - compares all elements with `other` array (unordered).\
+`Array& Normalize()` - removes identical files.\
+`const T& operator[]( const uint& index ) const` - returns element by `index`.\
+`T& operator[]( const uint& index )` - returns element by `index`.\
 `const T* GetSafe( const uint& index ) const` - returns pointer to element by index. Or `0` if inexists.\
 `T* GetSafe( const uint& index )` - returns pointer to element by index. Or `0` if inexists.\
 `const T& GetFirst() const` - returns the first element of this array.\
