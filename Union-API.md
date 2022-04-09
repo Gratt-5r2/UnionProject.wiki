@@ -30,8 +30,7 @@ Threading:
 - [ThreadLocker](https://github.com/Gratt-5r2/UnionProject/wiki/ThreadLocker)
 
 System:
-- Crc32
-- Crc64
+- [Crc checker](https://github.com/Gratt-5r2/UnionProject/wiki/Crc-checker)
 - Options
 - Timer
 - Union
