@@ -11,4 +11,4 @@
 3. ...
 
 ⠀  
-[← Previous page](https://github.com/Gratt-5r2/UnionProject/wiki) | [Next page →](https://github.com/Gratt-5r2/UnionProject/wiki/Know-the-name-and-signature)
+[← Home](https://github.com/Gratt-5r2/UnionProject/wiki) | [Next page →](https://github.com/Gratt-5r2/UnionProject/wiki/Know-the-name-and-signature)
