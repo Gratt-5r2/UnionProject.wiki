@@ -5,5 +5,5 @@
 
 # Practice
 1. [Hello, world!](https://github.com/Gratt-5r2/UnionProject/wiki/Hook-example-%231)
-2. [Change the NPC name](0)
+2. [Change the NPC name](https://github.com/Gratt-5r2/UnionProject/wiki/Hook-example-%232)
 3. ...
