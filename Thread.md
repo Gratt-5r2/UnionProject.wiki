@@ -36,7 +36,7 @@ void foo(int i) {
 void Test() {
   Array<Thread> threads;
   for( int i = 0; i < 20; i++ )
-    threads.Create( &foo ).Detach( (void*)i );
+    threads.Create( &foo ).Detach( (void*&)i );
 
   Thread::WaitForEnd( threads );
   cmd << "all threads end";
