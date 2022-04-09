@@ -186,3 +186,29 @@ if( nameLength > 0 )
 delete[] volumeName;
 ```
 ![image](https://user-images.githubusercontent.com/55413597/162584858-3286d229-6106-4887-9086-f67136d59480.png)
+
+⠀
+# Example
+```cpp
+bool Test() {
+  char fullFileNamesList[8192];
+  long filesCount = vdf_searchfile( (char*)"SystemPack.ini", fullFileNamesList );
+  if( filesCount == 0 )
+    return false;
+
+  string firstFileName = string( fullFileNamesList ).Split( "|" ).GetFirst();
+  long fileHandle = vdf_fopen( firstFileName.ToChar(), VDF_DEFAULT );
+  if( fileHandle == Invalid )
+    return false;
+
+  long fileSize = vdf_ffilesize( fileHandle );
+  char* fileData = new char[fileSize];
+  long readed = vdf_fread( fileHandle, fileData, fileSize );
+  vdf_fclose( fileHandle );
+  string partOfFileData( fileData, 200 );
+  delete fileData;
+  Message::Box( partOfFileData );
+  return true;
+}
+```
+![image](https://user-images.githubusercontent.com/55413597/162585233-31d105c8-3a63-48ec-95de-e1e1e9a557e9.png)
