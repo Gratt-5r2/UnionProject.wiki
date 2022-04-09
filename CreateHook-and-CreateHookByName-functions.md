@@ -48,3 +48,7 @@ unsigned int FindEngineAddress( string function_name, string type_anchor )
 `Hook_Detours` - changes the `func_A` function prologue. Guarantees 100% result, but can be incompatible with come modifications.  
 `Hook_CallPatch` - changes all engine instructions which used an address of `func_A` function. No guarantees 100% result, because not all instructions has an explicit address in the engine bytecode. But this method are compatible with all modifications.  
 `Hook_Auto` - tries the `Hook_CallPatch` at first. If unsuccessful, uses the `Hook_Detours`.
+
+⠀
+# NOTES:
+**[1]** if you made a mistake in the hook using `CreateHookByName`, the system will show the problem on game start.
