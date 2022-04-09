@@ -48,3 +48,6 @@ The project is divided into 3 spaces.
     * 📄 Plugin.cpp - the main source file which contains standard callback functions.
     * 📄 Plugin.patch - integrated patch file for direct modification of the process memory when launching the plugin.
   * 📄 resource.rc - contains information about .patch file and plugin version.
+
+⠀  
+[← Previous page](https://github.com/Gratt-5r2/UnionProject/wiki/Introduction) | [Next page →](https://github.com/Gratt-5r2/UnionProject/wiki/Default-functions)
