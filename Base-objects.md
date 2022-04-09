@@ -1,3 +1,5 @@
+[← Gothic API](https://github.com/Gratt-5r2/UnionProject/wiki/Gothic-API)
+
 ### zCObject
 • The main class of the gameplay classes is a `zCObject`. This is a smart-pointer object. Object will be deleted when `refCtr` (count of references) is `0`. To above count of references use a `AddRef()` method and `Release()` to reduce. After creating default count is `1`. Dont use operator `delete` directly to `zCObject` and its childs.
 ```cpp
