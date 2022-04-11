@@ -1,3 +1,5 @@
+[← Home](https://github.com/Gratt-5r2/UnionProject/wiki)
+
 # Patching
 `dynamic_cast` patch is a special patch which allow to use default `dynamic_cast` with engine and plugin classes. This patch ignores a `namespace` part of the class name. That mean `oCNpc` is equal to `Gothic_I_Classic::oCNpc`. Patch is activated differently for `MD` and `MT` runtime libraries.
 * `MT` uses a static runtime library and `dynamic_cast` integrated in project. You should export the address of this operator:
