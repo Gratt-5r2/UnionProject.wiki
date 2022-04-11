@@ -21,4 +21,4 @@ If you use many files with the same contents, you can use the VDFS optimization 
 ![image](https://user-images.githubusercontent.com/55413597/162811774-d445eb5e-9d65-40f0-bcf9-b9b43e4b57c9.png)
 
 ⠀  
-[← Previous page](https://github.com/Gratt-5r2/UnionProject/wiki/VDFS-and-startup-priority) | [Next page →](https://github.com/Gratt-5r2/UnionProject/wiki/Content-separation-by-Engine)
+[← Previous page](https://github.com/Gratt-5r2/UnionProject/wiki/VDFS-and-data-reading-priority) | [Next page →](https://github.com/Gratt-5r2/UnionProject/wiki/Content-separation-by-Engine)
