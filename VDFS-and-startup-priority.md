@@ -1,3 +1,5 @@
+[← Home](https://github.com/Gratt-5r2/UnionProject/wiki)
+
 The virtual file disk system (VDFS) is a file manager which organizes files and accelerates reading speed. This system works with a `.vdf` (`.mod`) file volumes. VDF volumes are different by priority. Priority in the VDFS is a timestamp specified by the developer. Higher time = higher priority.
 
 If the `.dll` has a **version** - priority will be defined by `.dll` version (not a `.vdf` timestamp). This allow to use a distributable (helper) plugins in your volume without being afraid that the highest priority volume will have an outdated version of the same distributable library.
