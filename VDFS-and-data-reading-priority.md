@@ -5,7 +5,7 @@ The virtual file disk system (VDFS) is a file manager which organizes files and 
 If the `.dll` has a **version** - priority will be defined by `.dll` version (not a `.vdf` timestamp). This allow to use a distributable (helper) plugins in your volume without being afraid that the highest priority volume will have an outdated version of the same distributable library.
 
 Union VDFS has two additional directories to publish some volumes:
-- `Gothic\Data\Plugins\` - this directory intended for publication .vdf volumes with `.dll` plugins.
+- `Gothic\Data\Plugins\` - this directory intended for publication `.vdf` volumes with `.dll` plugins.
 - `Gothic\Data\Patches\` - reserved for Ninja or special plugins with fixes. You can use this directory if the specifics of your project fit the 'patch' definition.
 
 ⠀  
