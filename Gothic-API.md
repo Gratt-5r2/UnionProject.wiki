@@ -36,3 +36,7 @@ The API can be separated into several large groups of classes.
 7. Worlds
 8. Renderer
 9. Other
+
+// TODO
+global objects
+inheritance
