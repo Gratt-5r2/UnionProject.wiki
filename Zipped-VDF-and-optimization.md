@@ -19,3 +19,6 @@ For a normal situation, the block ⅛ MB is optimal.
 If you use many files with the same contents, you can use the VDFS optimization tool. After that, all volume files will refer to the once data source.
 
 ![image](https://user-images.githubusercontent.com/55413597/162811774-d445eb5e-9d65-40f0-bcf9-b9b43e4b57c9.png)
+
+⠀  
+[← Previous page](https://github.com/Gratt-5r2/UnionProject/wiki/VDFS-and-startup-priority) | [Next page →](0)
