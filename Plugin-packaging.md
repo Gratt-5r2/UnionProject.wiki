@@ -13,4 +13,4 @@ Your product can be considered completed and high-quality if it assembled with t
     - If other `.dll`s relate directly to this project, these must have the same root of the name.
 
 ⠀  
-[← Home](https://github.com/Gratt-5r2/UnionProject/wiki) | [Next page →](https://github.com/Gratt-5r2/UnionProject/wiki/VDFS-and-startup-priority)
+[← Home](https://github.com/Gratt-5r2/UnionProject/wiki) | [Next page →](https://github.com/Gratt-5r2/UnionProject/wiki/VDFS-and-data-reading-priority)
