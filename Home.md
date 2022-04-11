@@ -13,4 +13,8 @@
 - [Hooks](https://github.com/Gratt-5r2/UnionProject/wiki/Hooks)
 - [dynamic_cast patch](https://github.com/Gratt-5r2/UnionProject/wiki/dynamic_cast-patch)
 
+### Publication
+- [Plugin packaging](https://github.com/Gratt-5r2/UnionProject/wiki/Plugin-packaging)
+- [VDFS and startup priority](https://github.com/Gratt-5r2/UnionProject/wiki/VDFS-and-startup-priority)
+
 `// TODO`
