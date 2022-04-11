@@ -15,7 +15,7 @@
 
 ### Publishing
 - [Plugin packaging](https://github.com/Gratt-5r2/UnionProject/wiki/Plugin-packaging)
-- [VDFS and startup priority](https://github.com/Gratt-5r2/UnionProject/wiki/VDFS-and-startup-priority)
+- [VDFS and data reading priority](https://github.com/Gratt-5r2/UnionProject/wiki/VDFS-and-data-reading-priority)
 - [Zipped VDF and optimization](https://github.com/Gratt-5r2/UnionProject/wiki/Zipped-VDF-and-optimization)
 - [Content separation by Engine](https://github.com/Gratt-5r2/UnionProject/wiki/Content-separation-by-Engine)
 
