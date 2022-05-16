@@ -39,6 +39,6 @@ void Test() {
     threads.Create( &foo ).Detach( (void*&)i );
 
   Thread::WaitForEnd( threads );
-  cmd << "all threads end";
+  cmd << "All threads completed\n";
 }
 ```
