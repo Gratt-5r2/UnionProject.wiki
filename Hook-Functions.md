@@ -14,18 +14,20 @@ class Hook<T> CreateHook( unsigned int or void* func_A, typename T func_B, enum 
 
 ⠀
 # macro `CreateHookByName`
-This macro uses a `FindEngineAddress` to automatically find the address in the engine.
 ```cpp
 class Hook<T> CreateHookByName( typename T func_A, typename T func_B, enum HookType hook_type )
 ```
 
 **Arguments:**  
-`func_A` - the target function pointer which be hooked.
+`func_A` - the target function pointer which be hooked.  
 `func_B` - the new compatible function pointer which should be called.  
 `hook_type` - is a method of hook.  
 
 **Return:**  
 `Hook<T>` - object which contains information about source and destination functions.
+### Note
+This macro uses a `FindEngineAddress` to automatically find the address in the engine.  
+Use this macro to create plugins for a few engine platforms.
 
 ⠀
 # function `FindEngineAddress`
