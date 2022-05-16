@@ -21,4 +21,4 @@
 
 
 ### Note
-The best way when you trying to use the `CallPatch` method, because this is the most friendly way to create library which should be compatible with modifications, patches, wrappers and other plugins. Use the `Detours` method only if the first way does not work. For automation the choosing process the `Hook_Auto` can help you. Use this flag as **default** if you don't need a specific type of hook.
+The best way when you trying to use the `CallPatch` method, because this is the most friendly way to create library which should be compatible with modifications, patches, wrappers and other plugins. Use the `Detours` method only if the first way does not work. For automation the choosing process the `Hook_Auto` can help you. Use this flag as **default** if you don't need a specific method of hook.
