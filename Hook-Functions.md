@@ -31,7 +31,7 @@ Use this macro to create plugins for a few engine platforms.
 
 ⠀
 # function `FindEngineAddress`
-This function uses to automatically find the address in the engine.
+This function uses to automatically find the address in the engine with the most appropriate signature.
 ```cpp
 unsigned int FindEngineAddress( string function_name, string type_anchor )
 ```
