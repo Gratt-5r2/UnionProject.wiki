@@ -7,19 +7,19 @@
 Models and visuals - is an elements of the 2D and 3D objects.
 ```
 • zCVisual            - base visual object
-  • zCDecal           - flat double-poly model with texture
-  • zCLightning       - not used
+  • zCDecal           - flat double-poly model with texture (wall dust, floor dirt)
+  • zCLightning       ╳ not used
   • zCMesh            - static 3DS model
     • zCVisualAnimate
       • zCMorphMesh   - morphable ASC mesh for vobs
       • zCModel       - biped ASC mesh
-  • zCProgMesh        - not used
+  • zCProgMesh        ╳ not used
   • zCProgMeshProto   - morphable ASC mesh for items
     • zCMeshSoftSkin  - element of zCModel. Used in composed models.
   • zCParticleFX      - effect defined in PFX.dat scripts
     • zCUnderwaterFX  - bubble effect
   • zCPolyStrip       - procedural poly trail
     • zCBolt          - specific poly trail
-  • zCFlash           - magic barrier and rait lighting effect
-  • zCQuadMark        - decal but interactive (blood, shadows and etc)
+  • zCFlash           - magic barrier and rain lighting effect
+  • zCQuadMark        - interactive decal (blood, shadows and etc)
 ```
