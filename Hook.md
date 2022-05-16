@@ -18,4 +18,7 @@
 `Hook_CallPatch` - changes all engine instructions which used an address of `func_A` function. No guarantees 100% result, because not all instructions has an explicit address in the engine bytecode. But this method are compatible with all modifications.\
 `Hook_Auto` - tries the `Hook_CallPatch` at first. If unsuccessful, uses the `Hook_Detours`.
 
-**Note:** the best way when you trying to use the `CallPatch` method, because this is the most friendly way to create library which should be compatible with modifications, patches, wrappers and other plugins. Use the `Detours` method only if the first way does not work. For automation the choosing process the `Hook_Auto` can help you. Use this flag as **default** if you don't need a specific type of hook.
+
+
+### Note
+The best way when you trying to use the `CallPatch` method, because this is the most friendly way to create library which should be compatible with modifications, patches, wrappers and other plugins. Use the `Detours` method only if the first way does not work. For automation the choosing process the `Hook_Auto` can help you. Use this flag as **default** if you don't need a specific type of hook.
