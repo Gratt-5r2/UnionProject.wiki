@@ -1,6 +1,6 @@
 # class `Thread`
-`Thread()` - creates empty thread.\
-`Thread( HPROC function )` - creates thread to function.\
+`Thread()` - creates empty thread context.\
+`Thread( HPROC function )` - creates thread context to function.\
 `void Init( HPROC function )` - sets function of this thread.\
 `ulong Detach( void* argument = Null )` - starts this thread and send argument.\
 `ulong DetachSuspended( void* argument = Null )` - starts this thread suspended and send argument.\
