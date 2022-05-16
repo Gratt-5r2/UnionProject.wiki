@@ -206,7 +206,7 @@ bool Test() {
   long readed = vdf_fread( fileHandle, fileData, fileSize );
   vdf_fclose( fileHandle );
   string partOfFileData( fileData, 200 );
-  delete fileData;
+  delete[] fileData;
   Message::Box( partOfFileData );
   return true;
 }
