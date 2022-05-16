@@ -2,6 +2,7 @@
 Allow to print messages to the file in the disk.
 
 `CLogger( string file )` - creates new logger object and file in the disk.
+
 `CCmd& operator << ( any ptr )` - print object
 `~CLogger()` - destroys this object and save flush data file to the disk.
 
